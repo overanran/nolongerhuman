@@ -1,0 +1,8 @@
+open Anaconda Navigator
+
+
+
+cd /d "C:\Users\anran\Desktop\STM32\Complicated Project\Handle\python"
+
+
+python handle.py
